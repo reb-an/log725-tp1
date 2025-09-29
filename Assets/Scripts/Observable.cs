@@ -5,22 +5,22 @@ public class Observable : MonoBehaviour
 {
     private readonly List<IObserver> m_observers = new List<IObserver>();
 
-    protected void RegisterObserver(IObserver observer)
+    public void RegisterObserver(IObserver observer)
     {
         m_observers.Add(observer);
     }
 
-    protected void UnregisterObserver(IObserver observer)
+    public void UnregisterObserver(IObserver observer)
     {
         m_observers.Remove(observer);
     }
 
-    protected void NotifyObservers(NotificationType notification)
+    protected void NotifyObservers(NotificationType notification, object value)
     {
         m_observers.ForEach(
             (observer) =>
             {
-                observer.UpdateOnNotify(notification);
+                observer.UpdateOnNotify(notification, value);
             }
         );
     }

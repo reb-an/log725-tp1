@@ -38,6 +38,11 @@ public class InventoryManager : Observable
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start() { }
 
+    public List<InventoryItem> GetInventoryItems()
+    {
+        return m_inventory;
+    }
+
     public bool TryUse(ItemType itemType)
     {
         InventoryItem item = m_inventory.Find((item) => item.GetItemID() == itemType);
@@ -45,7 +50,7 @@ public class InventoryManager : Observable
         if (item.Count > 0)
         {
             item.Count--;
-            this.NotifyObservers(NotificationType.INVENTORY_UPDATED);
+            this.NotifyObservers(NotificationType.INVENTORY_UPDATED, item);
             return true;
         }
 
@@ -54,7 +59,8 @@ public class InventoryManager : Observable
 
     public void Add(ItemType itemType)
     {
-        m_inventory.Find((item) => item.GetItemID() == itemType).Count++;
-        this.NotifyObservers(NotificationType.INVENTORY_UPDATED);
+        InventoryItem item = m_inventory.Find((item) => item.GetItemID() == itemType);
+        item.Count++;
+        this.NotifyObservers(NotificationType.INVENTORY_UPDATED, item);
     }
 }
