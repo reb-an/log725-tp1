@@ -1,0 +1,1534 @@
+fileFormatVersion: 2
+guid: 8272741a4a28f3145906d8f541f12a9d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5588804756356006556
+    second: BulletCol1OGApre2_0
+  - first:
+      213: -3510647529704555208
+    second: BulletCol1OGApre2_1
+  - first:
+      213: -309190649557619945
+    second: BulletCol1OGApre2_2
+  - first:
+      213: 3911244275041788472
+    second: BulletCol1OGApre2_3
+  - first:
+      213: -8078962134363076353
+    second: BulletCol1OGApre2_4
+  - first:
+      213: 569448679110334856
+    second: BulletCol1OGApre2_5
+  - first:
+      213: 6359505610432136018
+    second: BulletCol1OGApre2_6
+  - first:
+      213: -4928058188525447608
+    second: BulletCol1OGApre2_7
+  - first:
+      213: 8629380754149781657
+    second: BulletCol1OGApre2_8
+  - first:
+      213: 7743920731181097241
+    second: BulletCol1OGApre2_9
+  - first:
+      213: -5443735042949676348
+    second: BulletCol1OGApre2_10
+  - first:
+      213: 3623056122539822147
+    second: BulletCol1OGApre2_11
+  - first:
+      213: 5207931750980680201
+    second: BulletCol1OGApre2_12
+  - first:
+      213: -9029493050819234292
+    second: BulletCol1OGApre2_13
+  - first:
+      213: 8967500455903931158
+    second: BulletCol1OGApre2_14
+  - first:
+      213: -117645391229792315
+    second: BulletCol1OGApre2_15
+  - first:
+      213: 7201606991244749393
+    second: BulletCol1OGApre2_16
+  - first:
+      213: -6913556320161451148
+    second: BulletCol1OGApre2_17
+  - first:
+      213: -6860373518838741618
+    second: BulletCol1OGApre2_18
+  - first:
+      213: -5905405573107208213
+    second: BulletCol1OGApre2_19
+  - first:
+      213: 6876728936309335733
+    second: BulletCol1OGApre2_20
+  - first:
+      213: 712956638456401518
+    second: BulletCol1OGApre2_21
+  - first:
+      213: -3010058886304626917
+    second: BulletCol1OGApre2_22
+  - first:
+      213: 867115530190110046
+    second: BulletCol1OGApre2_23
+  - first:
+      213: 6791155116299012026
+    second: BulletCol1OGApre2_24
+  - first:
+      213: 4128137091086919019
+    second: BulletCol1OGApre2_25
+  - first:
+      213: 1480624998169399193
+    second: BulletCol1OGApre2_26
+  - first:
+      213: -4494456402747236955
+    second: BulletCol1OGApre2_27
+  - first:
+      213: -4970488298389679493
+    second: BulletCol1OGApre2_28
+  - first:
+      213: -1421389298453183755
+    second: BulletCol1OGApre2_29
+  - first:
+      213: 4433508309567495686
+    second: BulletCol1OGApre2_30
+  - first:
+      213: -7707640409800823124
+    second: BulletCol1OGApre2_31
+  - first:
+      213: -2529992493682987516
+    second: BulletCol1OGApre2_32
+  - first:
+      213: 4132266014458744896
+    second: BulletCol1OGApre2_33
+  - first:
+      213: 6798114420880170259
+    second: BulletCol1OGApre2_34
+  - first:
+      213: -5761393727274114760
+    second: BulletCol1OGApre2_35
+  - first:
+      213: -1379681209232307627
+    second: BulletCol1OGApre2_36
+  - first:
+      213: -2954642277945879509
+    second: BulletCol1OGApre2_37
+  - first:
+      213: -3701580629611939310
+    second: BulletCol1OGApre2_38
+  - first:
+      213: -5819996320923944576
+    second: BulletCol1OGApre2_39
+  - first:
+      213: 3228497442701434440
+    second: BulletCol1OGApre2_40
+  - first:
+      213: 19329312411116189
+    second: BulletCol1OGApre2_41
+  - first:
+      213: -6304732266009763889
+    second: BulletCol1OGApre2_42
+  - first:
+      213: 478538809982430094
+    second: BulletCol1OGApre2_43
+  - first:
+      213: -5509783325531827467
+    second: BulletCol1OGApre2_44
+  - first:
+      213: 7981616277891453658
+    second: BulletCol1OGApre2_45
+  - first:
+      213: 6568775114044754387
+    second: BulletCol1OGApre2_46
+  - first:
+      213: -2830990755983198671
+    second: BulletCol1OGApre2_47
+  - first:
+      213: -780654827748677034
+    second: BulletCol1OGApre2_48
+  - first:
+      213: 1397097115989210154
+    second: BulletCol1OGApre2_49
+  - first:
+      213: 3004863170353442118
+    second: BulletCol1OGApre2_50
+  - first:
+      213: 2342592604099480613
+    second: BulletCol1OGApre2_51
+  - first:
+      213: 6699045551781286133
+    second: BulletCol1OGApre2_52
+  - first:
+      213: -3595402133528098106
+    second: BulletCol1OGApre2_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 65
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 153
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c920d9da05c6f8d40800000000000000
+      internalID: 5588804756356006556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_1
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 153
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d7b540caca74fc0800000000000000
+      internalID: -3510647529704555208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_2
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 152
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71bee3d0eb885bbf0800000000000000
+      internalID: -309190649557619945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_3
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 153
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83265ab02f7874630800000000000000
+      internalID: 3911244275041788472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_4
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 153
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff805733eb2c1ef80800000000000000
+      internalID: -8078962134363076353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_5
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 152
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889df2c7e8617e700800000000000000
+      internalID: 569448679110334856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_6
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 153
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25349e898a0814850800000000000000
+      internalID: 6359505610432136018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_7
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 153
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8465c7000350c9bb0800000000000000
+      internalID: -4928058188525447608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_8
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 153
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990b0b25318b1c770800000000000000
+      internalID: 8629380754149781657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_9
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 153
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91125de30eee77b60800000000000000
+      internalID: 7743920731181097241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_10
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 153
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c283a112d7f374b0800000000000000
+      internalID: -5443735042949676348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_11
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 138
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c4a41095ea74230800000000000000
+      internalID: 3623056122539822147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_12
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 138
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a7eafa55a464840800000000000000
+      internalID: 5207931750980680201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_13
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 138
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06bf0c19ebc0b280800000000000000
+      internalID: -9029493050819234292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_14
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 138
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61bae4d1726f27c70800000000000000
+      internalID: 8967500455903931158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_15
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 134
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf4946d32a0e5ef0800000000000000
+      internalID: -117645391229792315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_16
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 134
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15aec1d176f31f360800000000000000
+      internalID: 7201606991244749393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_17
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 134
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473be1a082d1e00a0800000000000000
+      internalID: -6913556320161451148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_18
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 134
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85ce17e1ae0bc0a0800000000000000
+      internalID: -6860373518838741618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_19
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 134
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef25506be8cb0ea0800000000000000
+      internalID: -5905405573107208213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_20
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 121
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b62e59788c0f6f50800000000000000
+      internalID: 6876728936309335733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 120
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e4377094ee4e900800000000000000
+      internalID: 712956638456401518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_22
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 121
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b170ec0146f1a36d0800000000000000
+      internalID: -3010058886304626917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_23
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 121
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5db4340bfc980c00800000000000000
+      internalID: 867115530190110046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_24
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 120
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab74491e8970f3e50800000000000000
+      internalID: 6791155116299012026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_25
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 121
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65a95200d61a4930800000000000000
+      internalID: 4128137091086919019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_26
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 118
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f4375579c3c8410800000000000000
+      internalID: 1480624998169399193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_27
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 118
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad55cfd6bb70a1c0800000000000000
+      internalID: -4494456402747236955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_28
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 118
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b725f363a37450bb0800000000000000
+      internalID: -4970488298389679493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_29
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 118
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f20822c6f5364ce0800000000000000
+      internalID: -1421389298453183755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_30
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 118
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e538c515cf68d30800000000000000
+      internalID: 4433508309567495686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_31
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 79
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae206552e5f80590800000000000000
+      internalID: -7707640409800823124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_32
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 79
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40eee914b39a3ecd0800000000000000
+      internalID: -2529992493682987516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_33
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 79
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0409b35eb02c85930800000000000000
+      internalID: 4132266014458744896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_34
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 79
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31dd50f3c01c75e50800000000000000
+      internalID: 6798114420880170259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_35
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 79
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831a9a22eea6b00b0800000000000000
+      internalID: -5761393727274114760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_36
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 91
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a4d6400436adce0800000000000000
+      internalID: -1379681209232307627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_37
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 91
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b245fa8a0800ff6d0800000000000000
+      internalID: -2954642277945879509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_38
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 92
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a7388770851acc0800000000000000
+      internalID: -3701580629611939310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_39
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 92
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0897f398e283b3fa0800000000000000
+      internalID: -5819996320923944576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_40
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 92
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ed97e915dedcc20800000000000000
+      internalID: 3228497442701434440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_41
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 70
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92640048eba44000800000000000000
+      internalID: 19329312411116189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_42
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 70
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf5b8078671188a0800000000000000
+      internalID: -6304732266009763889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_43
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 71
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8bad34238c14a600800000000000000
+      internalID: 478538809982430094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_44
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 71
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f21e4ce1415983b0800000000000000
+      internalID: -5509783325531827467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_45
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 71
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2123167b564ce60800000000000000
+      internalID: 7981616277891453658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_46
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 43
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d94012d92af82b50800000000000000
+      internalID: 6568775114044754387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_47
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 43
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136f43b18ec46b8d0800000000000000
+      internalID: -2830990755983198671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_48
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 19
+        width: 13
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65aa8dbf19e8a25f0800000000000000
+      internalID: -780654827748677034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_49
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 33
+        width: 41
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a247243cc6c736310800000000000000
+      internalID: 1397097115989210154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_50
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 18
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d229b022b63b920800000000000000
+      internalID: 3004863170353442118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_51
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 18
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c8ec4df8f828020800000000000000
+      internalID: 2342592604099480613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_52
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 18
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f09510bf6ac7fc50800000000000000
+      internalID: 6699045551781286133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BulletCol1OGApre2_53
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 18
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca406e0fc09a1ec0800000000000000
+      internalID: -3595402133528098106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BulletCol1OGApre2_0: 5588804756356006556
+      BulletCol1OGApre2_1: -3510647529704555208
+      BulletCol1OGApre2_10: -5443735042949676348
+      BulletCol1OGApre2_11: 3623056122539822147
+      BulletCol1OGApre2_12: 5207931750980680201
+      BulletCol1OGApre2_13: -9029493050819234292
+      BulletCol1OGApre2_14: 8967500455903931158
+      BulletCol1OGApre2_15: -117645391229792315
+      BulletCol1OGApre2_16: 7201606991244749393
+      BulletCol1OGApre2_17: -6913556320161451148
+      BulletCol1OGApre2_18: -6860373518838741618
+      BulletCol1OGApre2_19: -5905405573107208213
+      BulletCol1OGApre2_2: -309190649557619945
+      BulletCol1OGApre2_20: 6876728936309335733
+      BulletCol1OGApre2_21: 712956638456401518
+      BulletCol1OGApre2_22: -3010058886304626917
+      BulletCol1OGApre2_23: 867115530190110046
+      BulletCol1OGApre2_24: 6791155116299012026
+      BulletCol1OGApre2_25: 4128137091086919019
+      BulletCol1OGApre2_26: 1480624998169399193
+      BulletCol1OGApre2_27: -4494456402747236955
+      BulletCol1OGApre2_28: -4970488298389679493
+      BulletCol1OGApre2_29: -1421389298453183755
+      BulletCol1OGApre2_3: 3911244275041788472
+      BulletCol1OGApre2_30: 4433508309567495686
+      BulletCol1OGApre2_31: -7707640409800823124
+      BulletCol1OGApre2_32: -2529992493682987516
+      BulletCol1OGApre2_33: 4132266014458744896
+      BulletCol1OGApre2_34: 6798114420880170259
+      BulletCol1OGApre2_35: -5761393727274114760
+      BulletCol1OGApre2_36: -1379681209232307627
+      BulletCol1OGApre2_37: -2954642277945879509
+      BulletCol1OGApre2_38: -3701580629611939310
+      BulletCol1OGApre2_39: -5819996320923944576
+      BulletCol1OGApre2_4: -8078962134363076353
+      BulletCol1OGApre2_40: 3228497442701434440
+      BulletCol1OGApre2_41: 19329312411116189
+      BulletCol1OGApre2_42: -6304732266009763889
+      BulletCol1OGApre2_43: 478538809982430094
+      BulletCol1OGApre2_44: -5509783325531827467
+      BulletCol1OGApre2_45: 7981616277891453658
+      BulletCol1OGApre2_46: 6568775114044754387
+      BulletCol1OGApre2_47: -2830990755983198671
+      BulletCol1OGApre2_48: -780654827748677034
+      BulletCol1OGApre2_49: 1397097115989210154
+      BulletCol1OGApre2_5: 569448679110334856
+      BulletCol1OGApre2_50: 3004863170353442118
+      BulletCol1OGApre2_51: 2342592604099480613
+      BulletCol1OGApre2_52: 6699045551781286133
+      BulletCol1OGApre2_53: -3595402133528098106
+      BulletCol1OGApre2_6: 6359505610432136018
+      BulletCol1OGApre2_7: -4928058188525447608
+      BulletCol1OGApre2_8: 8629380754149781657
+      BulletCol1OGApre2_9: 7743920731181097241
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
