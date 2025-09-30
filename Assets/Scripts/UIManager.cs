@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class UIManager : MonoBehaviour, IObserver
 {
@@ -15,7 +16,7 @@ public class UIManager : MonoBehaviour, IObserver
         for (int i = 0; i < m_bulletCountsTexts.Count; i++)
         {
             m_bulletCountsTexts[i].text = items[i].Count.ToString();
-            }
+        }
 
     }
 
@@ -37,5 +38,15 @@ public class UIManager : MonoBehaviour, IObserver
             //     m_bulletCountsTexts[i].text = 
             // }
         }
+    }
+
+    public void ReloadLevel()
+    {
+        SceneManager.LoadScene(1);
+    }
+
+    public void MuteUnmuteGame()
+    {
+        SoundManager.instance.MuteUnmuteGame();
     }
 }
