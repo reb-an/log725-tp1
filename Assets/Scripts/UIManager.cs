@@ -23,14 +23,6 @@ public class UIManager : MonoBehaviour, IObserver
         UpdateInventoryItemsDisplay();
     }
 
-    void Update()
-    {
-        if (Input.GetKeyUp(KeyCode.Escape))
-        {
-            SceneManager.LoadScene(0);
-        }
-    }
-
     void IObserver.UpdateOnNotify(NotificationType notification)
     {
         if (notification == NotificationType.INVENTORY_UPDATED)
@@ -45,15 +37,5 @@ public class UIManager : MonoBehaviour, IObserver
         {
             m_bulletCountsTexts[i].text = inventoryItems[i].Count.ToString();
         }
-    }
-
-    public void ReloadLevel()
-    {
-        SceneManager.LoadScene(1);
-    }
-
-    public void MuteUnmuteGame()
-    {
-        SoundManager.instance.MuteUnmuteGame();
     }
 }
