@@ -53,10 +53,11 @@ public class PlayerManager : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        PickUpBullet(other);
+        HandleBulletPickUp(other);
+        HandleTouchedExitPlatform(other);
     }
 
-    void PickUpBullet(Collider2D other)
+    void HandleBulletPickUp(Collider2D other)
     {
         if (other.CompareTag("RedBullet"))
         {
@@ -79,6 +80,14 @@ public class PlayerManager : MonoBehaviour
         {
             Destroy(other.gameObject);
             SoundManager.instance.PlayPlayerPickUpSound();
+        }
+    }
+
+    void HandleTouchedExitPlatform(Collider2D other)
+    {
+        if (other.CompareTag("ExitPlatform"))
+        {
+            GameManager.instance.LoadTitleScreen();
         }
     }
 }

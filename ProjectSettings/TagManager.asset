@@ -11,6 +11,7 @@ TagManager:
   - RedProjectile
   - BlueProjectile
   - GreenProjectile
+  - ExitPlatform
   layers:
   - Default
   - TransparentFX
