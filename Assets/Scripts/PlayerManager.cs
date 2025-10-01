@@ -87,7 +87,7 @@ public class PlayerManager : MonoBehaviour
     {
         if (other.CompareTag("ExitPlatform"))
         {
-            GameManager.instance.LoadTitleScreen();
+            GameManager.instance.HandleGameWon();
         }
     }
 }

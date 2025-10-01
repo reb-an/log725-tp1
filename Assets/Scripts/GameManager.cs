@@ -1,7 +1,8 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class GameManager : MonoBehaviour
+public class GameManager : Observable
 {
     public static GameManager instance;
 
@@ -14,6 +15,7 @@ public class GameManager : MonoBehaviour
         }
         else
         {
+            this.ClearObservers();
             Destroy(this.gameObject);
         }
     }
@@ -22,7 +24,7 @@ public class GameManager : MonoBehaviour
     {
         if (Input.GetKeyUp(KeyCode.Escape))
         {
-            SceneManager.LoadScene(0);
+            LoadTitleScreen();
         }
     }
 
@@ -39,5 +41,19 @@ public class GameManager : MonoBehaviour
     public void QuitGame()
     {
         Application.Quit();
+    }
+
+    public void HandleGameWon()
+    {
+        instance.NotifyObservers(NotificationType.GAME_WON);
+        SoundManager.instance.PlayGameWonSound();
+        StartCoroutine(LoadSceneAfterGameWon(1.5f, 0));
+    }
+
+    IEnumerator LoadSceneAfterGameWon(float delaySeconds, int sceneIdx)
+    {
+        yield return new WaitForSeconds(delaySeconds);
+
+        SceneManager.LoadScene(sceneIdx);
     }
 }

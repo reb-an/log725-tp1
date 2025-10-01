@@ -1,9 +1,8 @@
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
-public class UIManager : MonoBehaviour, IObserver
+public class UIManager : CommonUIManager, IObserver
 {
     [SerializeField]
     private InventoryManager m_inventoryManager;
@@ -11,6 +10,8 @@ public class UIManager : MonoBehaviour, IObserver
     [SerializeField]
     private List<TextMeshProUGUI> m_bulletCountsTexts;
 
+    [SerializeField]
+    private GameObject m_gameWonBanner;
     private List<InventoryItem> inventoryItems;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -21,6 +22,8 @@ public class UIManager : MonoBehaviour, IObserver
         inventoryItems = m_inventoryManager.GetInventoryItems();
 
         UpdateInventoryItemsDisplay();
+
+        GameManager.instance.RegisterObserver(this);
     }
 
     void IObserver.UpdateOnNotify(NotificationType notification)
@@ -28,6 +31,13 @@ public class UIManager : MonoBehaviour, IObserver
         if (notification == NotificationType.INVENTORY_UPDATED)
         {
             UpdateInventoryItemsDisplay();
+        }
+        else if (notification == NotificationType.GAME_WON)
+        {
+            if (m_gameWonBanner != null)
+            {
+                m_gameWonBanner.SetActive(true);
+            }
         }
     }
 

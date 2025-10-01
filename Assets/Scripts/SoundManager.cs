@@ -12,6 +12,9 @@ public class SoundManager : MonoBehaviour
     [SerializeField]
     private AudioClip m_music;
 
+    [SerializeField]
+    private AudioClip m_winJingle;
+
     [Header("Walls SFX")]
     [SerializeField]
     private AudioClip m_explosionSound_sfx;
@@ -64,6 +67,7 @@ public class SoundManager : MonoBehaviour
     public void MuteUnmuteGame()
     {
         m_isMuted = !m_isMuted;
+        Debug.Log("Toggle: "+m_isMuted);
         m_audioSourceMainSoundtrack.mute = !m_audioSourceMainSoundtrack.mute;
         m_audioSourceEnvironmentSfx.mute = !m_audioSourceEnvironmentSfx.mute;
         m_audioSourcePlayerSfx.mute = !m_audioSourcePlayerSfx.mute;
@@ -87,5 +91,10 @@ public class SoundManager : MonoBehaviour
     public void PlayPlayerHitSound()
     {
         m_audioSourcePlayerSfx.PlayOneShot(m_hit_sfx);
+    }
+
+    public void PlayGameWonSound()
+    {
+        m_audioSourceMainSoundtrack.PlayOneShot(m_winJingle);
     }
 }

@@ -5,6 +5,10 @@ public class Observable : MonoBehaviour
 {
     private readonly List<IObserver> m_observers = new List<IObserver>();
 
+    public void ClearObservers()
+    {
+        m_observers.Clear();
+    }
     public void RegisterObserver(IObserver observer)
     {
         m_observers.Add(observer);
