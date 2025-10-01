@@ -15,12 +15,12 @@ public class Observable : MonoBehaviour
         m_observers.Remove(observer);
     }
 
-    protected void NotifyObservers(NotificationType notification, object value)
+    protected void NotifyObservers(NotificationType notification)
     {
         m_observers.ForEach(
             (observer) =>
             {
-                observer.UpdateOnNotify(notification, value);
+                observer.UpdateOnNotify(notification);
             }
         );
     }

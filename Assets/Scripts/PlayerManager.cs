@@ -5,7 +5,6 @@ using UnityEngine;
 public class PlayerManager : MonoBehaviour
 {
     public InventoryManager m_inventoryManager;
-    public PlayerSoundManager m_soundManager;
 
     [SerializeField]
     private List<Rigidbody2D> m_projectilePrefabs;
@@ -48,7 +47,7 @@ public class PlayerManager : MonoBehaviour
 
             instance.linearVelocity = transform.right * 25f;
 
-            m_soundManager.PlayShootSound();
+            SoundManager.instance.PlayPlayerShootSound();
         }
     }
 
@@ -79,7 +78,7 @@ public class PlayerManager : MonoBehaviour
         )
         {
             Destroy(other.gameObject);
-            m_soundManager.PlayPickUpSound();
+            SoundManager.instance.PlayPlayerPickUpSound();
         }
     }
 }

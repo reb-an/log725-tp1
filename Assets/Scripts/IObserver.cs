@@ -8,5 +8,5 @@ public enum NotificationType
 
 public interface IObserver
 {
-    void UpdateOnNotify(NotificationType notification, object value);
+    void UpdateOnNotify(NotificationType notification);
 }

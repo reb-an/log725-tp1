@@ -50,7 +50,7 @@ public class InventoryManager : Observable
         if (item.Count > 0)
         {
             item.Count--;
-            this.NotifyObservers(NotificationType.INVENTORY_UPDATED, item);
+            this.NotifyObservers(NotificationType.INVENTORY_UPDATED);
             return true;
         }
 
@@ -59,8 +59,7 @@ public class InventoryManager : Observable
 
     public void Add(ItemType itemType)
     {
-        InventoryItem item = m_inventory.Find((item) => item.GetItemID() == itemType);
-        item.Count++;
-        this.NotifyObservers(NotificationType.INVENTORY_UPDATED, item);
+        m_inventory.Find((item) => item.GetItemID() == itemType).Count++;
+        this.NotifyObservers(NotificationType.INVENTORY_UPDATED);
     }
 }
