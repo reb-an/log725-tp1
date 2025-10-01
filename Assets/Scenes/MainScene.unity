@@ -475,25 +475,9 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4477516308398270057, guid: e276dba0013de4c4b8008c357288df49, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 4477516308398270057, guid: e276dba0013de4c4b8008c357288df49, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4477516308398270057, guid: e276dba0013de4c4b8008c357288df49, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 1908524088}
-    - target: {fileID: 4477516308398270057, guid: e276dba0013de4c4b8008c357288df49, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_CallState
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 4477516308398270057, guid: e276dba0013de4c4b8008c357288df49, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
-      value: SoundButtonManager, Assembly-CSharp
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1444795388}
     - target: {fileID: 5696024142348366223, guid: e276dba0013de4c4b8008c357288df49, type: 3}
       propertyPath: m_Name
       value: SoundBtnMute
@@ -1926,14 +1910,14 @@ PrefabInstance:
     - target: {fileID: 4617694915889328974, guid: e65a4503b9aa00d499039a0880bd36bc, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 1908524088}
+      objectReference: {fileID: 2114930535}
     - target: {fileID: 4617694915889328974, guid: e65a4503b9aa00d499039a0880bd36bc, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: ReloadLevel
+      value: LoadMainScene
       objectReference: {fileID: 0}
     - target: {fileID: 4617694915889328974, guid: e65a4503b9aa00d499039a0880bd36bc, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: UIManager, Assembly-CSharp
+      value: GameManager, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8917722066368125685, guid: e65a4503b9aa00d499039a0880bd36bc, type: 3}
       propertyPath: m_Name
@@ -3224,6 +3208,50 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5164543115392022962, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
   m_PrefabInstance: {fileID: 1850256856}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2114930534
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2114930536}
+  - component: {fileID: 2114930535}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2114930535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2114930534}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2225c6c60a8892f40962519c5d355253, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!4 &2114930536
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2114930534}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 713.51117, y: 269.51404, z: -2.8431277}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1485040171627306440
 GameObject:
   m_ObjectHideFlags: 0
@@ -3428,3 +3456,4 @@ SceneRoots:
   - {fileID: 1908524087}
   - {fileID: 598798258}
   - {fileID: 1444795389}
+  - {fileID: 2114930536}
