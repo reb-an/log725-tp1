@@ -757,6 +757,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2963674215612188974, guid: 107a574a44247a049b91e11a8c167e29, type: 3}
+      propertyPath: m_Size.y
+      value: 0.7044313
+      objectReference: {fileID: 0}
+    - target: {fileID: 2963674215612188974, guid: 107a574a44247a049b91e11a8c167e29, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.013777852
+      objectReference: {fileID: 0}
     - target: {fileID: 5765625226711553543, guid: 107a574a44247a049b91e11a8c167e29, type: 3}
       propertyPath: m_Name
       value: Joueur
@@ -4491,7 +4499,6 @@ BoxCollider2D:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 712641945}
   - {fileID: 501146442}
   - {fileID: 337470614}
   - {fileID: 363288261}
@@ -4502,3 +4509,4 @@ SceneRoots:
   - {fileID: 598798258}
   - {fileID: 1444795389}
   - {fileID: 2114930536}
+  - {fileID: 712641945}
