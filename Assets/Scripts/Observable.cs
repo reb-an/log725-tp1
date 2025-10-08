@@ -19,7 +19,7 @@ public class Observable : MonoBehaviour
         m_observers.Remove(observer);
     }
 
-    protected void NotifyObservers(NotificationType notification)
+    public void NotifyObservers(NotificationType notification)
     {
         m_observers.ForEach(
             (observer) =>

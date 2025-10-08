@@ -2,18 +2,17 @@ using UnityEngine;
 
 public class SoundManager : MonoBehaviour
 {
-    public static SoundManager instance;
-
+    private static SoundManager instance;
     private AudioSource m_audioSourceMainSoundtrack;
     private AudioSource m_audioSourceEnvironmentSfx;
     private AudioSource m_audioSourcePlayerSfx;
 
     [Header("General")]
     [SerializeField]
-    private AudioClip m_music;
+    private AudioClip m_background_music;
 
     [SerializeField]
-    private AudioClip m_winJingle;
+    private AudioClip m_winJingle_music;
 
     [Header("Walls SFX")]
     [SerializeField]
@@ -27,9 +26,14 @@ public class SoundManager : MonoBehaviour
     private AudioClip m_shoot_sfx;
 
     [SerializeField]
-    private AudioClip m_hit_sfx;
+    private AudioClip m_metal_click_sfx;
 
     private bool m_isMuted = false;
+
+    public static SoundManager GetInstance()
+    {
+        return instance;
+    }
 
     void Awake()
     {
@@ -47,11 +51,8 @@ public class SoundManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        // Set Up Audio Sources
-
-        // Main Soundtrack
         m_audioSourceMainSoundtrack = gameObject.AddComponent<AudioSource>();
-        m_audioSourceMainSoundtrack.clip = m_music;
+        m_audioSourceMainSoundtrack.clip = m_background_music;
         m_audioSourceMainSoundtrack.loop = true;
         m_audioSourceMainSoundtrack.Play();
 
@@ -67,7 +68,6 @@ public class SoundManager : MonoBehaviour
     public void MuteUnmuteGame()
     {
         m_isMuted = !m_isMuted;
-        Debug.Log("Toggle: "+m_isMuted);
         m_audioSourceMainSoundtrack.mute = !m_audioSourceMainSoundtrack.mute;
         m_audioSourceEnvironmentSfx.mute = !m_audioSourceEnvironmentSfx.mute;
         m_audioSourcePlayerSfx.mute = !m_audioSourcePlayerSfx.mute;
@@ -88,13 +88,13 @@ public class SoundManager : MonoBehaviour
         m_audioSourcePlayerSfx.PlayOneShot(m_shoot_sfx);
     }
 
-    public void PlayPlayerHitSound()
+    public void PlaySwitchOffSound()
     {
-        m_audioSourcePlayerSfx.PlayOneShot(m_hit_sfx);
+        m_audioSourceEnvironmentSfx.PlayOneShot(m_metal_click_sfx);
     }
 
     public void PlayGameWonSound()
     {
-        m_audioSourceMainSoundtrack.PlayOneShot(m_winJingle);
+        m_audioSourceMainSoundtrack.PlayOneShot(m_winJingle_music);
     }
 }

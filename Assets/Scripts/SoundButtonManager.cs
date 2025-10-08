@@ -20,6 +20,8 @@ public class SoundButtonManager : MonoBehaviour
 
     public void UpdateIcon()
     {
-        m_buttonIcon.sprite = SoundManager.instance.IsMuted() ? m_soundOffSprite : m_soundOnSprite;
+        m_buttonIcon.sprite = SoundManager.GetInstance().IsMuted()
+            ? m_soundOffSprite
+            : m_soundOnSprite;
     }
 }

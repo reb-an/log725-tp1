@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 
 public class GameManager : Observable
 {
-    public static GameManager instance;
+    private static GameManager instance;
 
     void Awake()
     {
@@ -18,6 +18,11 @@ public class GameManager : Observable
             this.ClearObservers();
             Destroy(this.gameObject);
         }
+    }
+
+    public static GameManager GetInstance()
+    {
+        return instance;
     }
 
     void Update()
@@ -46,7 +51,7 @@ public class GameManager : Observable
     public void HandleGameWon()
     {
         instance.NotifyObservers(NotificationType.GAME_WON);
-        SoundManager.instance.PlayGameWonSound();
+        SoundManager.GetInstance().PlayGameWonSound();
         StartCoroutine(LoadSceneAfterGameWon(1.5f, 0));
     }
 

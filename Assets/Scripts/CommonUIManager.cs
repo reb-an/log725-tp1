@@ -4,16 +4,16 @@ public class CommonUIManager : MonoBehaviour
 {
     public void QuitGame()
     {
-        GameManager.instance.QuitGame();
+        GameManager.GetInstance().QuitGame();
     }
 
     public void LoadLevel()
     {
-        GameManager.instance.LoadMainScene();
+        GameManager.GetInstance().LoadMainScene();
     }
 
     public void ToggleMute()
     {
-        SoundManager.instance.MuteUnmuteGame();
+        SoundManager.GetInstance().MuteUnmuteGame();
     }
 }

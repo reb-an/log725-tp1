@@ -89,7 +89,7 @@ GameObject:
   - component: {fileID: 4477516308398270057}
   - component: {fileID: 6908819382808385713}
   m_Layer: 5
-  m_Name: SoundBtnMute
+  m_Name: SoundBtn
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

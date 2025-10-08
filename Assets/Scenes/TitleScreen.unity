@@ -1072,12 +1072,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 47983edfc905306408792a559f75b32d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_music: {fileID: 8300000, guid: eed3cb943d94b304baaed9bd8cce6781, type: 3}
-  m_winJingle: {fileID: 0}
-  m_explosionSound_sfx: {fileID: 0}
-  m_pickUp_sfx: {fileID: 0}
-  m_shoot_sfx: {fileID: 0}
-  m_hit_sfx: {fileID: 0}
+  m_background_music: {fileID: 8300000, guid: eed3cb943d94b304baaed9bd8cce6781, type: 3}
+  m_winJingle_music: {fileID: 8300000, guid: ab88f76a43e4d444a8184ebf96750ce7, type: 3}
+  m_explosionSound_sfx: {fileID: 8300000, guid: 95b5ae1935bfec842892b2034e447c3b, type: 3}
+  m_pickUp_sfx: {fileID: 8300000, guid: 4b3c339aac04bbf45897f0c176f41f6a, type: 3}
+  m_shoot_sfx: {fileID: 8300000, guid: 50ed2907e247f974daa7e46adb22a5a5, type: 3}
+  m_metal_click_sfx: {fileID: 8300000, guid: a3dbdd7fa0f32e345837a4c0ecd5a7df, type: 3}
 --- !u!4 &1339929283
 Transform:
   m_ObjectHideFlags: 0

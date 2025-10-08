@@ -224,7 +224,7 @@ GameObject:
   - component: {fileID: 696989271800205188}
   - component: {fileID: 191033111294819686}
   m_Layer: 5
-  m_Name: Bullet Counter
+  m_Name: BulletCounter
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

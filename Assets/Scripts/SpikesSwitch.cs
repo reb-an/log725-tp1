@@ -1,8 +1,7 @@
 using System.Collections;
 using UnityEngine;
-using UnityEngine.UI;
 
-public class SpikesSwitch : MonoBehaviour
+public class TrapSwitch : MonoBehaviour
 {
     [SerializeField]
     private Sprite m_switchOn;
@@ -11,36 +10,28 @@ public class SpikesSwitch : MonoBehaviour
     private Sprite m_switchOff;
 
     [SerializeField]
-    private float m_stayTimeToTurnSwitchOff = 2f;
+    private float m_stepTimeForTrapDeactivation;
 
     [SerializeField]
-    private float m_timeToDeactivateSpikesCollider = 2f;
+    private float m_timeToDeactivateTrapCollider;
 
     [SerializeField]
-    private GameObject m_spikes;
+    private GameObject m_trap;
 
-    private SpriteRenderer m_switchImage;
+    [SerializeField]
+    private SpriteRenderer m_switchSpriteRenderer;
 
     private bool m_isPlayerOnSwitch = false;
     private bool m_isSwitchOn = true; // player has to turn it off to lower the spikes
-
     private Coroutine m_activeCoroutine;
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        m_switchImage = this.gameObject.GetComponent<SpriteRenderer>();
-    }
-
-    // Update is called once per frame
-    void Update() { }
 
     void OnTriggerEnter2D(Collider2D other)
     {
         if (m_isSwitchOn && other.CompareTag("Player"))
         {
             m_isPlayerOnSwitch = true;
-            m_activeCoroutine = StartCoroutine(TrySwitchingOffSpikes());
+
+            m_activeCoroutine = StartCoroutine(TrySwitchingOffTrap());
         }
     }
 
@@ -49,22 +40,27 @@ public class SpikesSwitch : MonoBehaviour
         if (m_isSwitchOn && other.CompareTag("Player"))
         {
             m_isPlayerOnSwitch = false;
+
             StopCoroutine(m_activeCoroutine);
         }
     }
 
-    IEnumerator TrySwitchingOffSpikes()
+    IEnumerator TrySwitchingOffTrap()
     {
-        yield return new WaitForSeconds(m_stayTimeToTurnSwitchOff);
+        yield return new WaitForSeconds(m_stepTimeForTrapDeactivation);
 
         if (m_isPlayerOnSwitch)
         {
             m_isSwitchOn = false;
-            Debug.Log("BUYE");
-            m_switchImage.sprite = m_switchOff;
-            m_spikes.GetComponent<Animator>().SetBool("shouldSwitchOff", true);
-            yield return new WaitForSeconds(m_timeToDeactivateSpikesCollider);
-            m_spikes.GetComponent<BoxCollider2D>().enabled = false;
+            m_switchSpriteRenderer.sprite = m_switchOff;
+
+            m_trap.GetComponent<Animator>().SetBool("shouldSwitchOff", true);
+
+            SoundManager.GetInstance().PlaySwitchOffSound();
+
+            yield return new WaitForSeconds(m_timeToDeactivateTrapCollider);
+
+            m_trap.GetComponent<BoxCollider2D>().enabled = false;
         }
     }
 }

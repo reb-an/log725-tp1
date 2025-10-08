@@ -1,5 +1,5 @@
-using System;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 public enum ItemType
@@ -11,55 +11,39 @@ public enum ItemType
 
 public interface IUsable
 {
-    public void Use();
-    public void Add();
-}
-
-[Serializable]
-public class InventoryItem
-{
-    [SerializeField]
-    private ItemType ItemID;
-
-    [SerializeField]
-    public int Count;
-
-    public ItemType GetItemID()
-    {
-        return ItemID;
-    }
+    public ItemType GetItemID();
+    public void Add(InventoryManager inventoryManager);
+    public bool TryUse(InventoryManager inventoryManager);
 }
 
 public class InventoryManager : Observable
 {
     [SerializeField]
-    private List<InventoryItem> m_inventory;
+    private List<BulletStashItem> m_initialBulletInventory;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start() { }
+    private readonly Dictionary<ItemType, IUsable> m_inventory =
+        new Dictionary<ItemType, IUsable>();
 
-    public List<InventoryItem> GetInventoryItems()
+    public List<IUsable> ListInventoryItems()
     {
-        return m_inventory;
+        return m_inventory.Values.ToList();
+    }
+
+    void Start()
+    {
+        foreach (var item in m_initialBulletInventory)
+        {
+            m_inventory.Add(item.GetItemID(), item);
+        }
     }
 
     public bool TryUse(ItemType itemType)
     {
-        InventoryItem item = m_inventory.Find((item) => item.GetItemID() == itemType);
-
-        if (item.Count > 0)
-        {
-            item.Count--;
-            this.NotifyObservers(NotificationType.INVENTORY_UPDATED);
-            return true;
-        }
-
-        return false;
+        return m_inventory[itemType].TryUse(this);
     }
 
     public void Add(ItemType itemType)
     {
-        m_inventory.Find((item) => item.GetItemID() == itemType).Count++;
-        this.NotifyObservers(NotificationType.INVENTORY_UPDATED);
+        m_inventory[itemType].Add(this);
     }
 }

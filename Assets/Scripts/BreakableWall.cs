@@ -12,7 +12,7 @@ public class BreakableWall : MonoBehaviour
     {
         if (other.CompareTag(m_vulnerableTag))
         {
-            SoundManager.instance.PlayExplosionSound();
+            SoundManager.GetInstance().PlayExplosionSound();
 
             var explosionInstance = Instantiate(
                 m_explosionPrefab,

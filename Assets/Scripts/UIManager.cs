@@ -12,18 +12,15 @@ public class UIManager : CommonUIManager, IObserver
 
     [SerializeField]
     private GameObject m_gameWonBanner;
-    private List<InventoryItem> inventoryItems;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         m_inventoryManager.RegisterObserver(this);
 
-        inventoryItems = m_inventoryManager.GetInventoryItems();
-
         UpdateInventoryItemsDisplay();
 
-        GameManager.instance.RegisterObserver(this);
+        GameManager.GetInstance().RegisterObserver(this);
     }
 
     void IObserver.UpdateOnNotify(NotificationType notification)
@@ -45,7 +42,9 @@ public class UIManager : CommonUIManager, IObserver
     {
         for (int i = 0; i < m_bulletCountsTexts.Count; i++)
         {
-            m_bulletCountsTexts[i].text = inventoryItems[i].Count.ToString();
+            m_bulletCountsTexts[i].text = (
+                (BulletStashItem)m_inventoryManager.ListInventoryItems()[i]
+            ).Count.ToString();
         }
     }
 }

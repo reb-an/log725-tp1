@@ -222,7 +222,11 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      arrowsdown_0: 1248200260599106479
+      arrowsdown_1: 4923043979058936698
+      arrowsdown_2: -3116766352357796022
+      arrowsdown_3: 7252000388597571950
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
