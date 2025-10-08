@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &3317241021044005705
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5163641259045420531, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
+      propertyPath: m_vulnerableTag
+      value: BlueProjectile
+      objectReference: {fileID: 0}
+    - target: {fileID: 5164543115392022962, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5164543115392022962, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5164543115392022962, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5164543115392022962, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5164543115392022962, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5164543115392022962, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5164543115392022962, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5164543115392022962, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5164543115392022962, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5164543115392022962, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7295925026115979288, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 9f0d7183ece3ec741b1d180cd9f06ea7, type: 3}
+    - target: {fileID: 8729123496910304004, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
+      propertyPath: m_Name
+      value: Breakable Wall Variant Green 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
