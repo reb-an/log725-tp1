@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class SoundManager : MonoBehaviour
+public class SoundManager : Observable
 {
     private static SoundManager instance;
     private AudioSource m_audioSourceMainSoundtrack;
@@ -71,6 +71,7 @@ public class SoundManager : MonoBehaviour
         m_audioSourceMainSoundtrack.mute = !m_audioSourceMainSoundtrack.mute;
         m_audioSourceEnvironmentSfx.mute = !m_audioSourceEnvironmentSfx.mute;
         m_audioSourcePlayerSfx.mute = !m_audioSourcePlayerSfx.mute;
+        NotifyObservers(NotificationType.VOLUME_UPDATED);
     }
 
     public void PlayExplosionSound()
