@@ -5,7 +5,7 @@ using UnityEngine;
 public class UIManager : CommonUIManager, IObserver
 {
     [SerializeField]
-    private InventoryManager m_inventoryManager;
+    private InventorySystem _inventorySystem;
 
     [SerializeField]
     private List<TextMeshProUGUI> m_bulletCountsTexts;
@@ -16,7 +16,8 @@ public class UIManager : CommonUIManager, IObserver
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        m_inventoryManager.RegisterObserver(this);
+        _inventorySystem = FindFirstObjectByType<InventorySystem>();
+        _inventorySystem.RegisterObserver(this);
 
         UpdateInventoryItemsDisplay();
 
@@ -42,9 +43,7 @@ public class UIManager : CommonUIManager, IObserver
     {
         for (int i = 0; i < m_bulletCountsTexts.Count; i++)
         {
-            m_bulletCountsTexts[i].text = (
-                (BulletStashItem)m_inventoryManager.ListInventoryItems()[i]
-            ).Count.ToString();
+            m_bulletCountsTexts[i].text = _inventorySystem.ListInventoryItems()[i].Count.ToString();
         }
     }
 }
