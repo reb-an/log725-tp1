@@ -42,28 +42,28 @@ public class ProjectileSystem : MonoBehaviour
     {
         foreach (var collision in _collisions)
         {
-            Debug.Log(collision.touchedObject);
-            if (!collision.touchedObject)
-                continue;
+            bool isRedProjectile = collision.CompareTag("RedProjectile");
+            bool isGreenProjectile = collision.CompareTag("GreenProjectile");
+            bool isBlueProjectile = collision.CompareTag("BlueProjectile");
 
             if (
-                (
-                    collision.CompareTag("RedProjectile")
-                    && collision.touchedObject.CompareTag("RedWall")
-                )
-                || (
-                    collision.CompareTag("GreenProjectile")
-                    && collision.touchedObject.CompareTag("GreenWall")
-                )
-                || (
-                    collision.CompareTag("BlueProjectile")
-                    && collision.touchedObject.CompareTag("BlueWall")
-                )
+                !collision.enteredObject
+                || (!isRedProjectile && !isGreenProjectile && !isBlueProjectile)
             )
             {
-                HandleWallExplosion(collision.touchedObject);
+                return;
             }
-            else if (!collision.touchedObject.CompareTag("Player"))
+
+            if (
+                (isRedProjectile && collision.enteredObject.CompareTag("RedWall"))
+                || (isGreenProjectile && collision.enteredObject.CompareTag("GreenWall"))
+                || (isBlueProjectile && collision.enteredObject.CompareTag("BlueWall"))
+            )
+            {
+                HandleWallExplosion(collision.enteredObject);
+            }
+
+            if (!collision.enteredObject.CompareTag("Player"))
             {
                 StartCoroutine(DestroyProjectileAfterDelay(collision, 0.017f));
             }

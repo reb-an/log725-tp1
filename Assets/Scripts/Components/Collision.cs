@@ -4,27 +4,45 @@ using UnityEngine;
 public class Collision : MonoBehaviour
 {
     [NonSerialized]
-    public Collider2D touchedObject;
+    public Collider2D enteredObject;
 
     [NonSerialized]
-    public bool didTouchObject = false;
-    private Collider2D _lastTouchedObject;
+    public Collider2D exitedObject;
+
+    [NonSerialized]
+    public Collider2D prevEnteredCollider;
+
+    [NonSerialized]
+    public Collider2D prevExitedCollider;
 
     void FixedUpdate()
     {
-        if (_lastTouchedObject != touchedObject)
+        if (enteredObject != prevEnteredCollider)
         {
-            didTouchObject = true;
-            _lastTouchedObject = touchedObject;
+            prevEnteredCollider = enteredObject;
         }
         else
         {
-            didTouchObject = false;
+            enteredObject = null;
+        }
+
+        if (exitedObject != prevExitedCollider)
+        {
+            prevExitedCollider = exitedObject;
+        }
+        else
+        {
+            exitedObject = null;
         }
     }
 
     public void OnTriggerEnter2D(Collider2D other)
     {
-        touchedObject = other;
+        enteredObject = other;
+    }
+
+    public void OnTriggerExit2D(Collider2D other)
+    {
+        exitedObject = other;
     }
 }

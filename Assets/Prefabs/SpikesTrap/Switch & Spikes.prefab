@@ -86,13 +86,33 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 4106116047095477542}
     - target: {fileID: 7602857518530077859, guid: e2b2083b5523cce4bae8aaf0c579d4cd, type: 3}
+      propertyPath: spikes
+      value: 
+      objectReference: {fileID: 4106116047095477542}
+    - target: {fileID: 7602857518530077859, guid: e2b2083b5523cce4bae8aaf0c579d4cd, type: 3}
       propertyPath: m_spikes
       value: 
       objectReference: {fileID: 4106116047095477542}
     - target: {fileID: 7602857518530077859, guid: e2b2083b5523cce4bae8aaf0c579d4cd, type: 3}
+      propertyPath: switchOn
+      value: 
+      objectReference: {fileID: 1707308499994325047, guid: 9ce6a324b76fbcc498f3d7f0eeaf0e82, type: 3}
+    - target: {fileID: 7602857518530077859, guid: e2b2083b5523cce4bae8aaf0c579d4cd, type: 3}
+      propertyPath: switchOff
+      value: 
+      objectReference: {fileID: 4649674277280446735, guid: 9ce6a324b76fbcc498f3d7f0eeaf0e82, type: 3}
+    - target: {fileID: 7602857518530077859, guid: e2b2083b5523cce4bae8aaf0c579d4cd, type: 3}
       propertyPath: m_switchSpriteRenderer
       value: 
       objectReference: {fileID: 1230025692832496057}
+    - target: {fileID: 7602857518530077859, guid: e2b2083b5523cce4bae8aaf0c579d4cd, type: 3}
+      propertyPath: stepTimeForTrapDeactivation
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7602857518530077859, guid: e2b2083b5523cce4bae8aaf0c579d4cd, type: 3}
+      propertyPath: timeToDeactivateTrapCollider
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 7602857518530077859, guid: e2b2083b5523cce4bae8aaf0c579d4cd, type: 3}
       propertyPath: m_stepTimeForTrapDeactivation
       value: 0.5
@@ -108,7 +128,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8545998664609146162, guid: e2b2083b5523cce4bae8aaf0c579d4cd, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1573355354995293351}
   m_SourcePrefab: {fileID: 100100000, guid: e2b2083b5523cce4bae8aaf0c579d4cd, type: 3}
 --- !u!212 &1230025692832496057 stripped
 SpriteRenderer:
@@ -120,6 +143,23 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3010464585599058493, guid: e2b2083b5523cce4bae8aaf0c579d4cd, type: 3}
   m_PrefabInstance: {fileID: 420914085759227102}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &8308613135613211116 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8545998664609146162, guid: e2b2083b5523cce4bae8aaf0c579d4cd, type: 3}
+  m_PrefabInstance: {fileID: 420914085759227102}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1573355354995293351
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8308613135613211116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 180ecbad02dcd174eb0211ccf843537e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &2708778200892308312
 PrefabInstance:
   m_ObjectHideFlags: 0

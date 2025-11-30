@@ -7,17 +7,19 @@ public class PlayerCollisionSystem : MonoBehaviour
 
     void Start()
     {
-        _playerCollision = FindFirstObjectByType<Collision>();
+        _playerCollision = GameObject.FindGameObjectWithTag("Player").GetComponent<Collision>();
         _inventorySystem = FindFirstObjectByType<InventorySystem>();
     }
 
     void FixedUpdate()
     {
-        if (!_playerCollision.didTouchObject)
+        if (_playerCollision.enteredObject == null)
+        {
             return;
+        }
 
-        HandleTouchedExitPlatform(_playerCollision.touchedObject);
-        HandleBulletPickUp(_playerCollision.touchedObject);
+        HandleBulletPickUp(_playerCollision.enteredObject);
+        HandleTouchedExitPlatform(_playerCollision.enteredObject);
     }
 
     void HandleTouchedExitPlatform(Collider2D other)
