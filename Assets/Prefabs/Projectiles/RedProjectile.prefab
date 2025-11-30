@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 164347056175497973}
   - component: {fileID: 4203926778013020656}
   - component: {fileID: -6626140000346482739}
-  - component: {fileID: 1491007496350625085}
+  - component: {fileID: 5500333336106691817}
   m_Layer: 0
   m_Name: RedProjectile
   m_TagString: RedProjectile
@@ -153,7 +153,7 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &1491007496350625085
+--- !u!114 &5500333336106691817
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -162,6 +162,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 3260966967454292219}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1e2bd294ce9695949b5fafef071643bd, type: 3}
+  m_Script: {fileID: 11500000, guid: 180ecbad02dcd174eb0211ccf843537e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  didTouchObject: 0

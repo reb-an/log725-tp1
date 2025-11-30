@@ -58,9 +58,14 @@ PrefabInstance:
       objectReference: {fileID: 21300000, guid: fa90cdbe9e9e25441b3a2d3ce512ed1d, type: 3}
     - target: {fileID: 8729123496910304004, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
       propertyPath: m_Name
-      value: Breakable Wall Variant Green
+      value: Breakable Wall Green
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 8729123496910304004, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
+      propertyPath: m_TagString
+      value: GreenWall
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 5163641259045420531, guid: c8e2f6f2143d1af4cb481e820972679e, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []

@@ -1258,11 +1258,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 5765625226711553543, guid: 107a574a44247a049b91e11a8c167e29, type: 3}
   m_PrefabInstance: {fileID: 337470614}
   m_PrefabAsset: {fileID: 0}
---- !u!50 &596041417 stripped
-Rigidbody2D:
-  m_CorrespondingSourceObject: {fileID: 8711331507283250305, guid: 107a574a44247a049b91e11a8c167e29, type: 3}
-  m_PrefabInstance: {fileID: 337470614}
-  m_PrefabAsset: {fileID: 0}
 --- !u!114 &596041419
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1276,7 +1271,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   vitesse: 40
-  rigidBody: {fileID: 596041417}
 --- !u!114 &596041420
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1311,7 +1305,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 180ecbad02dcd174eb0211ccf843537e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  didTouchObject: 0
 --- !u!1 &598798255
 GameObject:
   m_ObjectHideFlags: 0
@@ -1555,6 +1548,7 @@ Transform:
   - {fileID: 1226105501}
   - {fileID: 378093071}
   - {fileID: 882974973}
+  - {fileID: 903429678}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &797243052
@@ -1849,11 +1843,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7612510242841027323, guid: 49800854d15f2f84592f79a884adf967, type: 3}
   m_PrefabInstance: {fileID: 1742464834}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &845686021 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6194572919461046048, guid: e16fb74ec17bd244facb92c027335ded, type: 3}
-  m_PrefabInstance: {fileID: 4845702615338926240}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &848455036
 GameObject:
   m_ObjectHideFlags: 0
@@ -1959,6 +1948,51 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ce44b8bd18c62b3438ab9432d824d079, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &903429677
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 903429678}
+  - component: {fileID: 903429679}
+  m_Layer: 0
+  m_Name: ProjectileSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &903429678
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 903429677}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 758784362}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &903429679
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 903429677}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a56eab3e1effb0443ac20722094b5b2b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _explosionPrefab: {fileID: 7972505185642436349, guid: c45296d484a68294e96c3183d0cee884, type: 3}
 --- !u!1 &909342726
 GameObject:
   m_ObjectHideFlags: 0
@@ -5629,28 +5663,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 6194572919461046048, guid: e16fb74ec17bd244facb92c027335ded, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 4845702615338926244}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e16fb74ec17bd244facb92c027335ded, type: 3}
 --- !u!4 &4845702615338926241 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5159812053550202282, guid: e16fb74ec17bd244facb92c027335ded, type: 3}
   m_PrefabInstance: {fileID: 4845702615338926240}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &4845702615338926244
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 845686021}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 31cfcc5e9e67ea3478972586016087f6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!212 &5571558172998481679
 SpriteRenderer:
   m_ObjectHideFlags: 0

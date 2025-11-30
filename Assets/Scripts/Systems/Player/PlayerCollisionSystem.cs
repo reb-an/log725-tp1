@@ -2,12 +2,12 @@ using UnityEngine;
 
 public class PlayerCollisionSystem : MonoBehaviour
 {
-    private PlayerCollision _playerCollision;
+    private Collision _playerCollision;
     private InventorySystem _inventorySystem;
 
     void Start()
     {
-        _playerCollision = FindFirstObjectByType<PlayerCollision>();
+        _playerCollision = FindFirstObjectByType<Collision>();
         _inventorySystem = FindFirstObjectByType<InventorySystem>();
     }
 

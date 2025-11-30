@@ -12,9 +12,12 @@ public enum ItemType
 public class InventorySystem : Observable
 {
     private Inventory _inventory;
+    private ProjectileSystem _projectileSystem;
 
     void Start()
     {
+        _projectileSystem = FindFirstObjectByType<ProjectileSystem>();
+
         _inventory = FindFirstObjectByType<Inventory>();
 
         foreach (var item in _inventory.initialItems)
@@ -35,15 +38,20 @@ public class InventorySystem : Observable
 
         _inventory.items[itemType].Count--;
 
-        Rigidbody2D instance = Instantiate(
+        _projectileSystem.Instantiate(
             _inventory.items[itemType].actionPrefab,
-            _inventory.transform.position,
-            _inventory.transform.rotation
+            _inventory.transform
         );
 
-        instance.linearVelocity = _inventory.transform.right * 25f;
+        // Rigidbody2D instance = Instantiate(
+        //     _inventory.items[itemType].actionPrefab,
+        //     _inventory.transform.position,
+        //     _inventory.transform.rotation
+        // );
 
-        SoundManager.GetInstance().PlayPlayerShootSound();
+        // instance.linearVelocity = _inventory.transform.right * 25f;
+
+        // SoundManager.GetInstance().PlayPlayerShootSound();
 
         NotifyObservers(NotificationType.INVENTORY_UPDATED);
 

@@ -10,11 +10,10 @@ GameObject:
   m_Component:
   - component: {fileID: 5164543115392022962}
   - component: {fileID: 7295925026115979288}
-  - component: {fileID: 5163641259045420531}
   - component: {fileID: 1692623003032943384}
   m_Layer: 0
-  m_Name: Breakable Wall
-  m_TagString: Untagged
+  m_Name: Breakable Wall Red
+  m_TagString: RedWall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -89,21 +88,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &5163641259045420531
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8729123496910304004}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fad9ec9a364c5cc44b10efc4ec5a78d9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_explosionSound_sfx: {fileID: 8300000, guid: 95b5ae1935bfec842892b2034e447c3b, type: 3}
-  m_explosionPrefab: {fileID: 7972505185642436349, guid: c45296d484a68294e96c3183d0cee884, type: 3}
-  m_vulnerableTag: RedProjectile
 --- !u!61 &1692623003032943384
 BoxCollider2D:
   m_ObjectHideFlags: 0

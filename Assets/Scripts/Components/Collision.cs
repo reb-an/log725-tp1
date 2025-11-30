@@ -1,10 +1,12 @@
 using System;
 using UnityEngine;
 
-public class PlayerCollision : MonoBehaviour
+public class Collision : MonoBehaviour
 {
     [NonSerialized]
     public Collider2D touchedObject;
+
+    [NonSerialized]
     public bool didTouchObject = false;
     private Collider2D _lastTouchedObject;
 

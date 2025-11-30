@@ -60,7 +60,8 @@ PrefabInstance:
       propertyPath: m_TagString
       value: GreenProjectile
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 1491007496350625085, guid: d2250cbdec05d1a46a6d5e41524c0bcf, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
