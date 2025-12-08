@@ -13,5 +13,6 @@ MonoBehaviour:
   m_Name: RedAmmoData
   m_EditorClassIdentifier: 
   itemType: 0
+  pickUpSfx: {fileID: 8300000, guid: 4b3c339aac04bbf45897f0c176f41f6a, type: 3}
   projectilePrefab: {fileID: -6626140000346482739, guid: d2250cbdec05d1a46a6d5e41524c0bcf, type: 3}
-  UIDisplay: {fileID: 0}
+  shootSfx: {fileID: 8300000, guid: 50ed2907e247f974daa7e46adb22a5a5, type: 3}

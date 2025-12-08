@@ -2,9 +2,9 @@ using UnityEngine;
 
 public class GreenAmmoStrategy : IAmmoStrategy
 {
-    public void OnAdd()
+    public void OnAdd(ItemSO itemData)
     {
-        SoundManager.GetInstance().PlayPlayerPickUpSound();
+        SoundManager.GetInstance().PlayPlayerSound(itemData.pickUpSfx);
     }
 
     public void OnUse(InventorySystem inventorySystem, ItemSO itemData)

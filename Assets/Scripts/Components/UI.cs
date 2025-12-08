@@ -5,7 +5,7 @@ using UnityEngine.UI;
 
 public class UI : MonoBehaviour
 {
-    public List<TextMeshProUGUI> bulletCountsTexts;
+    public List<TextMeshProUGUI> counterTexts;
 
     public GameObject gameWonBanner;
 

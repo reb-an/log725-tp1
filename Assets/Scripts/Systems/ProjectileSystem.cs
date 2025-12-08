@@ -7,7 +7,7 @@ public class ProjectileSystem : MonoBehaviour
     private class ProjectileData
     {
         public Collision collision;
-        public IItemStrategy strategy;
+        public IAmmoStrategy strategy;
     }
 
     private readonly List<ProjectileData> _projectiles = new List<ProjectileData>();
@@ -15,7 +15,7 @@ public class ProjectileSystem : MonoBehaviour
     [SerializeField]
     private GameObject _explosionPrefab;
 
-    public void ShootAmmo(AmmoSO ammoData, Transform locationTransform, IItemStrategy strategy)
+    public void ShootAmmo(AmmoSO ammoData, Transform locationTransform, IAmmoStrategy strategy)
     {
         Rigidbody2D instance = Instantiate(
             ammoData.projectilePrefab,
@@ -25,7 +25,7 @@ public class ProjectileSystem : MonoBehaviour
 
         instance.linearVelocity = locationTransform.right * 25f;
 
-        SoundManager.GetInstance().PlayPlayerShootSound();
+        SoundManager.GetInstance().PlayPlayerSound(ammoData.shootSfx);
 
         Collision projectileCollision = instance.GetComponent<Collision>();
 
@@ -63,11 +63,7 @@ public class ProjectileSystem : MonoBehaviour
                 continue;
             }
 
-            if (
-                ((IAmmoStrategy)projectileData.strategy).HandleWallCollision(
-                    collision.enteredObject
-                )
-            )
+            if (projectileData.strategy.HandleWallCollision(collision.enteredObject))
             {
                 HandleWallExplosion(collision.enteredObject, _explosionPrefab);
             }

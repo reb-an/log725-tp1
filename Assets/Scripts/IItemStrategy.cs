@@ -1,5 +1,5 @@
 public interface IItemStrategy
 {
-    void OnAdd();
+    void OnAdd(ItemSO itemData);
     void OnUse(InventorySystem inventorySystem, ItemSO itemData);
 }

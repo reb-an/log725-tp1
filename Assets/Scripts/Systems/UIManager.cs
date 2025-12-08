@@ -44,11 +44,9 @@ public class UIManager : MonoBehaviour, IObserver
 
     private void UpdateInventoryItemsDisplay()
     {
-        for (int i = 0; i < _ui.bulletCountsTexts.Count; i++)
+        for (int i = 0; i < _ui.counterTexts.Count; i++)
         {
-            _ui.bulletCountsTexts[i].text = _inventorySystem
-                .ListInventoryItems()[i]
-                .Count.ToString();
+            _ui.counterTexts[i].text = _inventorySystem.ListInventoryItems()[i].Count.ToString();
         }
     }
 

@@ -12,4 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b272249354b0a654788b83d22c8b1cd8, type: 3}
   m_Name: CoinData
   m_EditorClassIdentifier: 
-  itemType: 0
+  itemType: 3
+  pickUpSfx: {fileID: 8300000, guid: 80a74a6b16104974b9e2bb25a2e6b4f0, type: 3}

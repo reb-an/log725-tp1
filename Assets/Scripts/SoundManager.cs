@@ -18,13 +18,6 @@ public class SoundManager : Observable
     [SerializeField]
     private AudioClip m_explosionSound_sfx;
 
-    [Header("Player SFX")]
-    [SerializeField]
-    private AudioClip m_pickUp_sfx;
-
-    [SerializeField]
-    private AudioClip m_shoot_sfx;
-
     [SerializeField]
     private AudioClip m_metal_click_sfx;
 
@@ -79,16 +72,6 @@ public class SoundManager : Observable
         m_audioSourceEnvironmentSfx.PlayOneShot(m_explosionSound_sfx);
     }
 
-    public void PlayPlayerPickUpSound()
-    {
-        m_audioSourcePlayerSfx.PlayOneShot(m_pickUp_sfx);
-    }
-
-    public void PlayPlayerShootSound()
-    {
-        m_audioSourcePlayerSfx.PlayOneShot(m_shoot_sfx);
-    }
-
     public void PlaySwitchOffSound()
     {
         m_audioSourceEnvironmentSfx.PlayOneShot(m_metal_click_sfx);
@@ -97,5 +80,10 @@ public class SoundManager : Observable
     public void PlayGameWonSound()
     {
         m_audioSourceMainSoundtrack.PlayOneShot(m_winJingle_music);
+    }
+
+    public void PlayPlayerSound(AudioClip sfx)
+    {
+        m_audioSourcePlayerSfx.PlayOneShot(sfx);
     }
 }

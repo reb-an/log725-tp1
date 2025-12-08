@@ -12,6 +12,8 @@ public static class ItemFactory
                 return new GreenAmmoStrategy();
             case ItemType.BULLET_BLUE:
                 return new BlueAmmoStrategy();
+            case ItemType.COIN:
+                return new CoinStrategy();
             default:
                 Debug.LogWarning(
                     $"Unknown ItemType: {itemData.itemType}. Defaulting to Red strategy."

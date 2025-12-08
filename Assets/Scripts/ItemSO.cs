@@ -4,4 +4,5 @@ using UnityEngine;
 public class ItemSO : ScriptableObject
 {
     public ItemType itemType;
+    public AudioClip pickUpSfx;
 }

@@ -57,12 +57,11 @@ public class InventorySystem : Observable
     public void Add(ItemSO itemData)
     {
         inventory.items[itemData.itemType].Count++;
-
         inventory.items[itemData.itemType].itemData = itemData;
 
         var strategy = ItemFactory.CreateItemStrategy(itemData);
 
-        strategy.OnAdd();
+        strategy.OnAdd(itemData);
 
         NotifyObservers(NotificationType.INVENTORY_UPDATED);
     }

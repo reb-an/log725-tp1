@@ -4,4 +4,6 @@ using UnityEngine;
 public class AmmoSO : ItemSO
 {
     public Rigidbody2D projectilePrefab;
+
+    public AudioClip shootSfx;
 }

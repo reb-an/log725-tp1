@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 45b33e7bcf1fa914592b8c3fe2bec0d2, type: 3}
   m_Name: GreenAmmoData
   m_EditorClassIdentifier: 
-  itemType: 0
-  projectilePrefab: {fileID: -6626140000346482739, guid: d2250cbdec05d1a46a6d5e41524c0bcf, type: 3}
-  UIDisplay: {fileID: 0}
+  itemType: 1
+  pickUpSfx: {fileID: 8300000, guid: 4b3c339aac04bbf45897f0c176f41f6a, type: 3}
+  projectilePrefab: {fileID: 8716851820812354145, guid: 0fd7148c02858aa459a2bfa7b2546f1b, type: 3}
+  shootSfx: {fileID: 8300000, guid: 50ed2907e247f974daa7e46adb22a5a5, type: 3}

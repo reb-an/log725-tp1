@@ -12,9 +12,9 @@ GameObject:
   - component: {fileID: 7882734339774084827}
   - component: {fileID: 8711331507283250305}
   - component: {fileID: 2963674215612188974}
-  - component: {fileID: 2142259950105330330}
-  - component: {fileID: 3973515685959930441}
-  - component: {fileID: 7915235309549516013}
+  - component: {fileID: 3634867869532889801}
+  - component: {fileID: 1025452666322171734}
+  - component: {fileID: 7636497111182267701}
   m_Layer: 0
   m_Name: Joueur
   m_TagString: Player
@@ -165,7 +165,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 0.7044313}
   m_EdgeRadius: 0
---- !u!114 &2142259950105330330
+--- !u!114 &3634867869532889801
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -174,20 +174,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 5765625226711553543}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5d85a6fdf9cc10d419f5a24ef0553094, type: 3}
+  m_Script: {fileID: 11500000, guid: 724d330f4f80be74ebe54853775ece34, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_initialBulletInventory:
-  - m_itemID: 0
-    Count: 2
-    m_projectilePrefab: {fileID: -6626140000346482739, guid: d2250cbdec05d1a46a6d5e41524c0bcf, type: 3}
-  - m_itemID: 1
-    Count: 0
-    m_projectilePrefab: {fileID: 8716851820812354145, guid: 0fd7148c02858aa459a2bfa7b2546f1b, type: 3}
-  - m_itemID: 2
-    Count: 0
-    m_projectilePrefab: {fileID: 6734673381898160265, guid: 34b381d7c5bb480408b0ea64d4075a34, type: 3}
---- !u!114 &3973515685959930441
+  vitesse: 40
+--- !u!114 &1025452666322171734
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -196,11 +187,19 @@ MonoBehaviour:
   m_GameObject: {fileID: 5765625226711553543}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 00ffe033eff1caf4b918c75423d486bb, type: 3}
+  m_Script: {fileID: 11500000, guid: 1a597b09d4b4a05428bfe5d5ba4172ef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_inventoryManager: {fileID: 2142259950105330330}
---- !u!114 &7915235309549516013
+  initialItems:
+  - Count: 2
+    itemData: {fileID: 11400000, guid: 357ad66aed3442843875c669a19dbdf2, type: 2}
+  - Count: 0
+    itemData: {fileID: 11400000, guid: 0d922e4d381156f4db95effac0b1d350, type: 2}
+  - Count: 0
+    itemData: {fileID: 11400000, guid: 59ba43f3b57a4bf4bae7ae74f573ea21, type: 2}
+  - Count: 0
+    itemData: {fileID: 11400000, guid: a2885b89e54ab76449cc5c7b19f15c38, type: 2}
+--- !u!114 &7636497111182267701
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -209,7 +208,6 @@ MonoBehaviour:
   m_GameObject: {fileID: 5765625226711553543}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a668b04e9b28c8428e1c8c16bcb173c, type: 3}
+  m_Script: {fileID: 11500000, guid: 180ecbad02dcd174eb0211ccf843537e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _vitesse: 40
