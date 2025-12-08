@@ -18,7 +18,7 @@ public class PlayerCollisionSystem : MonoBehaviour
             return;
         }
 
-        HandleBulletPickUp(_playerCollision.enteredObject);
+        HandleItemPickUp(_playerCollision.enteredObject);
         HandleTouchedExitPlatform(_playerCollision.enteredObject);
     }
 
@@ -30,19 +30,11 @@ public class PlayerCollisionSystem : MonoBehaviour
         }
     }
 
-    void HandleBulletPickUp(Collider2D other)
+    void HandleItemPickUp(Collider2D other)
     {
-        if (other.CompareTag("RedBullet"))
+        if (other.GetComponent<Item>())
         {
-            _inventorySystem.PickUpBullet(ItemType.BULLET_RED, other);
-        }
-        else if (other.CompareTag("BlueBullet"))
-        {
-            _inventorySystem.PickUpBullet(ItemType.BULLET_BLUE, other);
-        }
-        else if (other.CompareTag("GreenBullet"))
-        {
-            _inventorySystem.PickUpBullet(ItemType.BULLET_GREEN, other);
+            _inventorySystem.PickUpItem(other);
         }
     }
 }

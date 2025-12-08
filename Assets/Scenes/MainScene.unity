@@ -292,7 +292,7 @@ Transform:
   m_GameObject: {fileID: 185060401}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -443, y: -242, z: 0}
+  m_LocalPosition: {x: -6.5, y: 3.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -303,7 +303,7 @@ Transform:
   - {fileID: 42970960}
   - {fileID: 825958729}
   - {fileID: 1619412217}
-  m_Father: {fileID: 1435504443}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &186940985
 GameObject:
@@ -1094,13 +1094,13 @@ Transform:
   m_GameObject: {fileID: 363288260}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -443.75122, y: -242.1159, z: 0.036768943}
+  m_LocalPosition: {x: -7.2512207, y: 3.3840942, z: 0.036768943}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5673726830111040497}
   - {fileID: 1010480961}
-  m_Father: {fileID: 1435504443}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &378093070
 GameObject:
@@ -1616,7 +1616,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 598798258}
-  - {fileID: 1444795389}
   - {fileID: 2114930536}
   - {fileID: 1746186965}
   - {fileID: 1226105501}
@@ -3394,9 +3393,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 337470615}
-  - {fileID: 363288261}
   - {fileID: 101171216}
-  - {fileID: 185060402}
   - {fileID: 4845702615338926241}
   - {fileID: 213559073}
   - {fileID: 1908524087}
@@ -3447,11 +3444,11 @@ Transform:
   m_GameObject: {fileID: 1444795387}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 277.01117, y: 24.014038, z: -2.8431277}
+  m_LocalPosition: {x: 713.51117, y: 269.51404, z: -2.8431277}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 758784362}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1562972293
 GameObject:
@@ -5855,3 +5852,6 @@ SceneRoots:
   - {fileID: 501146442}
   - {fileID: 758784362}
   - {fileID: 1435504443}
+  - {fileID: 1444795389}
+  - {fileID: 185060402}
+  - {fileID: 363288261}

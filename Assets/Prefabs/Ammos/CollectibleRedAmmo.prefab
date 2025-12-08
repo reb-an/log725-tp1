@@ -12,8 +12,9 @@ GameObject:
   - component: {fileID: 1367374173270649215}
   - component: {fileID: 4095808753225246260}
   - component: {fileID: 1609379059518727902}
+  - component: {fileID: 3346637979103193175}
   m_Layer: 0
-  m_Name: RedBulletCollectible
+  m_Name: CollectibleRedAmmo
   m_TagString: RedBullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -157,3 +158,16 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &3346637979103193175
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4459682975197242420}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e6044dcfe13ae843be8b52ff4cdf13d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  itemData: {fileID: 11400000, guid: 357ad66aed3442843875c669a19dbdf2, type: 2}

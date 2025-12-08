@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -7,62 +8,61 @@ public enum ItemType
     BULLET_RED,
     BULLET_GREEN,
     BULLET_BLUE,
+    COIN,
 }
 
 public class InventorySystem : Observable
 {
-    private Inventory _inventory;
-    private ProjectileSystem _projectileSystem;
+    [NonSerialized]
+    public Inventory inventory;
+
+    [NonSerialized]
+    public ProjectileSystem projectileSystem;
 
     void Start()
     {
-        _projectileSystem = FindFirstObjectByType<ProjectileSystem>();
+        projectileSystem = FindFirstObjectByType<ProjectileSystem>();
 
-        _inventory = FindFirstObjectByType<Inventory>();
+        inventory = FindFirstObjectByType<Inventory>();
 
-        foreach (var item in _inventory.initialItems)
+        foreach (var item in inventory.initialItems)
         {
-            _inventory.items.Add(item.Type, item);
+            inventory.items.Add(item.itemData.itemType, item);
         }
     }
 
-    public List<BulletStashItem> ListInventoryItems()
+    public List<ItemInventoryStash> ListInventoryItems()
     {
-        return _inventory.items.Values.ToList();
+        return inventory.items.Values.ToList();
     }
 
     public bool TryUse(ItemType itemType)
     {
-        if (_inventory.items[itemType].Count <= 0)
+        ItemInventoryStash itemInventoryStash = inventory.items[itemType];
+
+        if (itemInventoryStash.Count <= 0)
             return false;
 
-        _inventory.items[itemType].Count--;
+        itemInventoryStash.Count--;
 
-        _projectileSystem.Instantiate(
-            _inventory.items[itemType].actionPrefab,
-            _inventory.transform
-        );
+        var strategy = ItemFactory.CreateItemStrategy(itemInventoryStash.itemData);
 
-        // Rigidbody2D instance = Instantiate(
-        //     _inventory.items[itemType].actionPrefab,
-        //     _inventory.transform.position,
-        //     _inventory.transform.rotation
-        // );
-
-        // instance.linearVelocity = _inventory.transform.right * 25f;
-
-        // SoundManager.GetInstance().PlayPlayerShootSound();
+        strategy.OnUse(this, itemInventoryStash.itemData);
 
         NotifyObservers(NotificationType.INVENTORY_UPDATED);
 
         return true;
     }
 
-    public void Add(ItemType itemType)
+    public void Add(ItemSO itemData)
     {
-        _inventory.items[itemType].Count++;
+        inventory.items[itemData.itemType].Count++;
 
-        SoundManager.GetInstance().PlayPlayerPickUpSound();
+        inventory.items[itemData.itemType].itemData = itemData;
+
+        var strategy = ItemFactory.CreateItemStrategy(itemData);
+
+        strategy.OnAdd();
 
         NotifyObservers(NotificationType.INVENTORY_UPDATED);
     }
@@ -93,10 +93,10 @@ public class InventorySystem : Observable
         TryUse(itemType);
     }
 
-    public void PickUpBullet(ItemType itemType, Collider2D ammo)
+    public void PickUpItem(Collider2D collectedItem)
     {
-        Add(itemType);
+        Add(collectedItem.GetComponent<Item>().itemData);
 
-        Destroy(ammo.gameObject);
+        Destroy(collectedItem.gameObject);
     }
 }

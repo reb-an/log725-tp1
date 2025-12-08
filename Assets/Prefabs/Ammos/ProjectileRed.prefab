@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: -6626140000346482739}
   - component: {fileID: 5500333336106691817}
   m_Layer: 0
-  m_Name: RedProjectile
+  m_Name: ProjectileRed
   m_TagString: RedProjectile
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

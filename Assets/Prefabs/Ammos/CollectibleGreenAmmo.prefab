@@ -12,6 +12,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 4132266014458744896, guid: 8272741a4a28f3145906d8f541f12a9d, type: 3}
+    - target: {fileID: 3346637979103193175, guid: 454ca2ab252760b40a569a783f568f00, type: 3}
+      propertyPath: itemData
+      value: 
+      objectReference: {fileID: 11400000, guid: 0d922e4d381156f4db95effac0b1d350, type: 2}
     - target: {fileID: 4459682975197242420, guid: 454ca2ab252760b40a569a783f568f00, type: 3}
       propertyPath: m_Name
       value: GreenBullet
@@ -22,11 +26,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7230408153197208614, guid: 454ca2ab252760b40a569a783f568f00, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -4.5
       objectReference: {fileID: 0}
     - target: {fileID: 7230408153197208614, guid: 454ca2ab252760b40a569a783f568f00, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 3.5
       objectReference: {fileID: 0}
     - target: {fileID: 7230408153197208614, guid: 454ca2ab252760b40a569a783f568f00, type: 3}
       propertyPath: m_LocalPosition.z
@@ -38,15 +42,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7230408153197208614, guid: 454ca2ab252760b40a569a783f568f00, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 7230408153197208614, guid: 454ca2ab252760b40a569a783f568f00, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 7230408153197208614, guid: 454ca2ab252760b40a569a783f568f00, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 7230408153197208614, guid: 454ca2ab252760b40a569a783f568f00, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x

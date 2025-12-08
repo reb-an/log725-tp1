@@ -4,9 +4,9 @@ using UnityEngine;
 
 public class Inventory : MonoBehaviour
 {
-    public List<BulletStashItem> initialItems;
+    public List<ItemInventoryStash> initialItems;
 
     [NonSerialized]
-    public readonly Dictionary<ItemType, BulletStashItem> items =
-        new Dictionary<ItemType, BulletStashItem>();
+    public readonly Dictionary<ItemType, ItemInventoryStash> items =
+        new Dictionary<ItemType, ItemInventoryStash>();
 }

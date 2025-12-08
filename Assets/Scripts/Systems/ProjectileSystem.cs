@@ -4,15 +4,21 @@ using UnityEngine;
 
 public class ProjectileSystem : MonoBehaviour
 {
-    private readonly List<Collision> _collisions = new List<Collision>();
+    private class ProjectileData
+    {
+        public Collision collision;
+        public IItemStrategy strategy;
+    }
+
+    private readonly List<ProjectileData> _projectiles = new List<ProjectileData>();
 
     [SerializeField]
     private GameObject _explosionPrefab;
 
-    public void Instantiate(Rigidbody2D prefab, Transform locationTransform)
+    public void ShootAmmo(AmmoSO ammoData, Transform locationTransform, IItemStrategy strategy)
     {
         Rigidbody2D instance = Instantiate(
-            prefab,
+            ammoData.projectilePrefab,
             locationTransform.position,
             locationTransform.rotation
         );
@@ -22,7 +28,10 @@ public class ProjectileSystem : MonoBehaviour
         SoundManager.GetInstance().PlayPlayerShootSound();
 
         Collision projectileCollision = instance.GetComponent<Collision>();
-        _collisions.Add(projectileCollision);
+
+        _projectiles.Add(
+            new ProjectileData { collision = projectileCollision, strategy = strategy }
+        );
 
         StartCoroutine(DestroyProjectileAfterDelay(projectileCollision, 0.3f));
     }
@@ -33,34 +42,34 @@ public class ProjectileSystem : MonoBehaviour
 
         if (projectile)
         {
-            _collisions.Remove(projectile);
+            var data = _projectiles.Find(p => p.collision == projectile);
+            if (data != null)
+            {
+                _projectiles.Remove(data);
+            }
+
             Destroy(projectile.gameObject);
         }
     }
 
     void FixedUpdate()
     {
-        foreach (var collision in _collisions)
+        foreach (var projectileData in _projectiles)
         {
-            bool isRedProjectile = collision.CompareTag("RedProjectile");
-            bool isGreenProjectile = collision.CompareTag("GreenProjectile");
-            bool isBlueProjectile = collision.CompareTag("BlueProjectile");
+            var collision = projectileData.collision;
 
-            if (
-                !collision.enteredObject
-                || (!isRedProjectile && !isGreenProjectile && !isBlueProjectile)
-            )
+            if (!collision.enteredObject)
             {
-                return;
+                continue;
             }
 
             if (
-                (isRedProjectile && collision.enteredObject.CompareTag("RedWall"))
-                || (isGreenProjectile && collision.enteredObject.CompareTag("GreenWall"))
-                || (isBlueProjectile && collision.enteredObject.CompareTag("BlueWall"))
+                ((IAmmoStrategy)projectileData.strategy).HandleWallCollision(
+                    collision.enteredObject
+                )
             )
             {
-                HandleWallExplosion(collision.enteredObject);
+                HandleWallExplosion(collision.enteredObject, _explosionPrefab);
             }
 
             if (!collision.enteredObject.CompareTag("Player"))
@@ -70,12 +79,12 @@ public class ProjectileSystem : MonoBehaviour
         }
     }
 
-    void HandleWallExplosion(Collider2D wall)
+    private void HandleWallExplosion(Collider2D wall, GameObject explosionPrefab)
     {
         SoundManager.GetInstance().PlayExplosionSound();
 
         var explosionInstance = Instantiate(
-            _explosionPrefab,
+            explosionPrefab,
             wall.transform.position,
             wall.transform.rotation
         );
@@ -83,7 +92,6 @@ public class ProjectileSystem : MonoBehaviour
         wall.gameObject.SetActive(false);
 
         Destroy(explosionInstance, 0.4f);
-
         Destroy(wall.gameObject, 0.5f);
     }
 }
