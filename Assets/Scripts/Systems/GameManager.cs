@@ -45,7 +45,14 @@ public class GameManager : Observable
 
     public void QuitGame()
     {
-        Application.Quit();
+        if (SceneManager.GetActiveScene().buildIndex != 0)
+        {
+            LoadTitleScreen();
+        }
+        else
+        {
+            Application.Quit();
+        }
     }
 
     public void HandleGameWon()

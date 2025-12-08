@@ -6,6 +6,11 @@ public class UIManager : MonoBehaviour, IObserver
 
     private UI _ui;
 
+    void Awake()
+    {
+        _ui = null;
+    }
+
     void Start()
     {
         _ui = FindFirstObjectByType<UI>();
@@ -19,6 +24,8 @@ public class UIManager : MonoBehaviour, IObserver
 
         GameManager.GetInstance().RegisterObserver(this);
         SoundManager.GetInstance().RegisterObserver(this);
+
+        UpdateSoundDisplay();
     }
 
     void IObserver.UpdateOnNotify(NotificationType notification)
@@ -36,9 +43,7 @@ public class UIManager : MonoBehaviour, IObserver
         }
         else if (notification == NotificationType.VOLUME_UPDATED)
         {
-            _ui.buttonIcon.sprite = SoundManager.GetInstance().IsMuted()
-                ? _ui.soundOffSprite
-                : _ui.soundOnSprite;
+            UpdateSoundDisplay();
         }
     }
 
@@ -48,6 +53,18 @@ public class UIManager : MonoBehaviour, IObserver
         {
             _ui.counterTexts[i].text = _inventorySystem.ListInventoryItems()[i].Count.ToString();
         }
+    }
+
+    private void UpdateSoundDisplay()
+    {
+        if (_ui.buttonIcon == null)
+        {
+            _ui = FindFirstObjectByType<UI>();
+        }
+
+        _ui.buttonIcon.sprite = SoundManager.GetInstance().IsMuted()
+            ? _ui.soundOffSprite
+            : _ui.soundOnSprite;
     }
 
     public void QuitGame()
